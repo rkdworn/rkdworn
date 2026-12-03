@@ -32,6 +32,7 @@
 | **2026 AI·SW중심대학 디지털 경진대회 : AI부문** | 팀&#8288;&nbsp;(&#8288;5&#8288;인&#8288;)&#8288; | **19위** | 269팀 (867명) |
 | **2026 AI 활용 전국 대학생 창업 해커톤** | 개&#8288;인&#8288; | **본선** | - |
 | **롯데 AX 챌린지 2026** | 개&#8288;인&#8288; | **본선** | - |
+| **Predicting Credit Card Fraud (Kaggle)** | 개&#8288;인&#8288; | **83위** | 3,769팀 |
 | **Solar Filament Segmentation Challenge 2026 (Kaggle)** | 개&#8288;인&#8288; | **242위** | 1,567팀 (1,708명) |
 
 
@@ -54,6 +55,7 @@
 | [**다시봄 (dasibom-welfare-ai)**](https://github.com/rkdworn/dasibom-welfare-ai) | 사&#8288;회&#8288;보&#8288;장&#8288;&nbsp;경&#8288;진&#8288;대&#8288;회&#8288; | Python LightGBM SHAP scikit-learn pandas | **[장려상(한국사회보장정보원장상) · 4위]** 복지행정·민원개선 분야. 탈락·수급 중지 가구의 위기 재발을 조기 선별하고 신청까지 잇는 AI 서비스 설계 및 한국복지패널(11~20차, 49,476가구·연도) 기반 LightGBM·TreeSHAP 사전 검증(상위 5% 포착률 38%→57%) |
 | **Port AI Competition** Private | 데&#8288;이&#8288;콘&#8288; | Python PyTorch | **선박 부품 분류 AI 모델 개발**: 선박 부품 표준 분류 체계 해석 및 비정형 품목 카탈로그 식별 (공모전 10위) |
 | **DACON-AI-Agent-Behavior-Inference** Private | 데&#8288;이&#8288;콘&#8288; | PyTorch DeBERTa Knowledge Distillation | **AI 에이전트 행동 추론 모델 개발**: 대화 맥락 기반 14종 에이전트 Action 분류를 위한 DeBERTa 파인튜닝 및 불균형 클래스·KD 실험 (경진대회 19위) |
+| **Predicting-Credit-Card-Fraud** Private | K&#8288;a&#8288;g&#8288;g&#8288;l&#8288;e&#8288; | Python LightGBM scikit-learn PyTorch | **[83위 / 3,769팀 (상위 2.2%)]** Kaggle Playground S6E11 신용카드 사기 탐지(FDS) 이진 분류. 누수 방지 조합·센트 풀링 Target Encoding, GLM 기반 LightGBM·잔차 MLP, 행 위치 디트렌딩 및 OOF 스태킹·rank-logit 블렌딩으로 CV ROC AUC 0.9528 달성 |
 | [**Solar Filament Segmentation Challenge 2026**](https://github.com/rkdworn/Solar-Filament-Segmentation-Challenge-2026) | K&#8288;a&#8288;g&#8288;g&#8288;l&#8288;e&#8288; | PyTorch EfficientNetV2-S U-Net scikit-learn OpenCV | 태양 H-α 이미지에서 필라멘트를 개체 단위로 분할하는 대회에 개인으로 참가했습니다. EfficientNetV2-S U-Net을 주석가 평균 마스크(soft label)로 학습하고, 히스테리시스 묶기와 학습형 개체 필터로 후처리를 설계했습니다. 교차검증 PQ 0.449, 비공개 리더보드 PQ 0.36으로 1,567팀 중 242위를 기록했고, 기술 보고서와 재현 가능한 코드·가중치를 제출했습니다. |
 | **LOTTE-AX-CHALLENGE-2026** Private | 롯&#8288;데&#8288;&nbsp;A&#8288;X&#8288;&nbsp;챌&#8288;린&#8288;지&#8288; | Python OpenAI FastAPI statsmodels pandas LightGBM | **[본선 진출]** 롯데케미칼 첨단소재 2027 수요·트렌드 전망 AI Agent 및 웹 데모 개발. LLM(질문 이해·설명)과 코드(수치 연산)를 분리하고, 4층 시계열·전이·이벤트 모델(ETS·SARIMA·ARDL·GEV)과 사실/가정/추정·원문 출처 기반 RAG 질의응답 파이프라인 구현 |
 | [**ko-paper-explainer-sft-vs-dpo**](https://github.com/rkdworn/ko-paper-explainer-sft-vs-dpo) | 토&#8288;이&#8288;&nbsp;프&#8288;로&#8288;젝&#8288;트&#8288; | Python Qwen LoRA DPO | **한국어 논문 해설 LLM 정렬 실험**: arXiv 영어 AI 논문 초록 해설 태스크에서 SFT 단독 vs SFT+DPO 모델 비교 |
