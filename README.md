@@ -102,24 +102,7 @@
 
 ### 📜 Certifications
 
-**옵션 1 (텍스트형)**
 - **AI Fluency: Framework and foundations** — *Claude Academy* (2026.12) · [Verify](https://academy.claude.com/verify/ae24e2d81ee9d6339f565f1cbb24a6ff)
-
-**옵션 2 (이미지 배지형)**
-<table>
-  <tr>
-    <td width="220" align="center">
-      <a href="https://academy.claude.com/verify/ae24e2d81ee9d6339f565f1cbb24a6ff">
-        <img src="assets/claude-ai-fluency.png" width="200" alt="Claude Academy - AI Fluency: Framework and foundations" />
-      </a>
-    </td>
-    <td>
-      <strong>AI Fluency: Framework and foundations</strong><br />
-      <em>Claude Academy</em> · Issued 2026.12.12<br />
-      <a href="https://academy.claude.com/verify/ae24e2d81ee9d6339f565f1cbb24a6ff">Verify Credential</a>
-    </td>
-  </tr>
-</table>
 
 ---
 
